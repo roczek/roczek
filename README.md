@@ -1,8 +1,18 @@
 # Hi, I'm Antoni 👋
 
-I'm learning software development in Warsaw and working on JavaScript plugins for ZSB Hub, an Electron desktop application.
+I'm learning software development in Warsaw and building JavaScript/TypeScript
+desktop projects and plugins for ZSB Hub.
 
 ## My projects
+
+### [Neon Casino](https://github.com/roczek/neon-casino)
+
+A desktop side project built with **Electron, React, TypeScript, and SQLite**.
+It has 20 virtual game rooms, interactive Blackjack and Mines, animated Plinko,
+a persistent play journal, and a match-odds simulation calculator.
+All play uses fictional Coins.
+
+[Source and setup](https://github.com/roczek/neon-casino)
 
 ### [Fingerprint Diagnostic](https://github.com/roczek/zsb-fingerprint-diagnostic)
 
@@ -48,6 +58,6 @@ See the [beta testing and contributor guide](BETA-TESTING.md).
 
 ## What I'm learning
 
-- JavaScript and Electron plugin development
+- JavaScript, TypeScript, React, and Electron development
 - Debugging integrations and handling compatibility changes
 - Regression testing and writing useful documentation
