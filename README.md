@@ -8,7 +8,11 @@ I'm learning software development in Warsaw and working on JavaScript plugins fo
 
 My original plugin for comparing browser fingerprint components across temporary Electron sessions. It reports which components differ when settings such as CPU count, memory, language, and screen size change.
 
-Published as an experimental prototype with offline regression tests.
+Published as an experimental prototype with Node regression tests and real
+Electron fixtures for renderer behavior, session cleanup, and baseline
+persistence across a process restart.
+[How the tests work](https://github.com/roczek/zsb-fingerprint-diagnostic/blob/main/docs/TESTING.md)
+
 [Source](https://github.com/roczek/zsb-fingerprint-diagnostic) · [Downloads](https://github.com/roczek/zsb-fingerprint-diagnostic/releases)
 
 ### [Routed Account Setup](https://github.com/roczek/zsb-account-setup)
@@ -16,6 +20,10 @@ Published as an experimental prototype with offline regression tests.
 I'm continuing development of a plugin that opens account setup through a selected Hub network route and imports the account into Hub.
 
 Originally created by [rowkav09](https://github.com/rowkav09). My work builds on version **1.6.0**, with the original author's permission to take over development.
+
+Recent work includes fixing profile decoding on newer sandboxed Electron
+runtimes and making the renderer and dialog integration suites reproducible.
+[Changes](https://github.com/roczek/zsb-account-setup/blob/main/CHANGELOG.md)
 
 [Source](https://github.com/roczek/zsb-account-setup) · [Downloads](https://github.com/roczek/zsb-account-setup/releases)
 
