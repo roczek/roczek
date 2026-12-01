@@ -42,6 +42,10 @@ are welcome. Each repository includes setup instructions, a contribution guide,
 and automated checks. The plugins are early community builds; offline tests
 are separate from validation against the live service.
 
+ZSB Hub is currently in closed beta. You can still run the offline tests and
+contribute to these public plugins without Hub access.
+See the [beta testing and contributor guide](BETA-TESTING.md).
+
 ## What I'm learning
 
 - JavaScript and Electron plugin development
